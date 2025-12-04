@@ -1,0 +1,22 @@
+```python
+import random
+
+courses = ["Math", "Science", "History", "English", "Programming"]
+grades = ["A", "B", "C", "D", "F"]
+
+for i in range(10):
+    course = random.choice(courses)
+    grade = random.choice(grades)
+    print(f"I got a {grade} in {course} class.")
+
+num_students = random.randint(20, 30)
+print(f"There are {num_students} students in the school.")
+
+total_score = 0
+for _ in range(num_students):
+    score = random.randint(0, 100)
+    total_score += score
+
+average_score = total_score / num_students
+print(f"The average score of the students is {average_score}")
+```
